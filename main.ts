@@ -1,13 +1,16 @@
 // Gugu Ice Kart Grand Prix — entry program (Node 22, standard library only).
-// The game is this directory's game/ folder: penguin kart racing with 8 named
-// racers, 3 icy tracks, 3 laps, blue-to-orange drift-boost tiers, 4 items
-// (snowball, fish rocket, shield, aurora boost), Grand Prix cup points,
-// golden-fish garage upgrades, 6 medals and a time-trial ghost, plain static
-// files a desktop browser loads offline. This program hands it in: it copies
-// game/ and screenshots/ to /output and writes /output/dossier.json with the
+// The game is this directory's game/ folder: penguin kart racing with 12 named
+// racers, 6 tracks (84 named corners), 3 laps, blue-to-orange drift-boost
+// tiers, 8 items (snowball, fish rocket, shield, aurora boost, ice mine,
+// magnet fish, blizzard field, golden crown), slipstream-steal overtakes,
+// aurora-ring slingshots, 3 cups (Snow / Aurora / Royal), 18 feats,
+// golden-fish garage upgrades and a time-trial ghost, plain static files a
+// desktop browser loads offline. This program hands it in: it copies game/
+// and screenshots/ to /output and writes /output/dossier.json with the
 // vendored make.fun library.
-// Screenshots/ holds the 4 entry renders (mid-drift cover, track/cup select,
-// garage, cup podium); the first by name is the cover.
+// Screenshots/ holds the 4 entry renders (mid-action cover with slipstream /
+// ring / drift labels, 6-track + 3-cup select, garage with 12-racer stats and
+// 18 feats, Royal Cup podium); the first by name is the cover.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
